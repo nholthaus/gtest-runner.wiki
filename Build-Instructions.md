@@ -24,6 +24,8 @@ Building the gtest-runner from source requires having the following programs ins
 
 ***
 
+These steps have been tested on Windows 10, but should be similar or the same for Windows 7/8.
+
 1. `Download the [Latest Source .zip](https://github.com/nholthaus/gtest-runner/releases), then unzip the source files.
   * example: extract the files to `C:\workspace\gtest-runner`
 2. Open a command line terminal by typing `cmd` into the cortana/start menu bar.
@@ -53,13 +55,18 @@ Building the gtest-runner from source requires having the following programs ins
 
 The installer is used to create program shortcuts and links in your application menu. If you prefer not to use the installer (or can't use it), you can still run `gtest-runner.exe` directly from the Release directory.
 
-### Ubuntu (14.04 Trusty) Build
+### Ubuntu Build
+
+***
+
+These steps have been tested on Ubuntu 14.04 LTS
 
 1. Open a terminal window
-2. `Download the [Latest Source .tar.gz](https://github.com/nholthaus/gtest-runner/releases), then un-tar the source code
-  - `cd ~/Downloads`
-  - `tar xvzf gtest-runner-1.0.0.tar.gz ~/gtest-runner-1.0.0`
-  - `cd ~/gtest-runner-1.0.0`
+2. Clone the repository and checkout the latest version of the code
+  - `git clone git@github.com:nholthaus/gtest-runner.git ~/gtest-runner`
+  - `cd ~/gtest-runner`
+  - `git tag -l`
+  - `git checkout [version]`, where [version] was the newest version tag, example: `git checkout v1.0.0`
 3. Get gcc 4.9.3 (skip this setp if you already have it, or have a newer version)
   - `sudo add-apt-repository ppa:ubuntu-toolchain-r/test -y`
   - `sudo apt-get update -qq`
@@ -72,7 +79,19 @@ The installer is used to create program shortcuts and links in your application 
   - `sudo apt-get install qt56xmlpatterns -y`
   - `source /opt/qt56/bin/qt56-env.sh`
 5. Get CMake 3.4.3 (skip this setp if you already have it, or have a newer version)
+  - `sudo add-apt-repository ppa:george-edison55/cmake-3.x -y`
+  - `sudo apt-get update -qq`
+  - `sudo apt-get install cmake -y`
+6. Build and install the code
+  - `cd ~/gtest-runner`
+  - `mkdir build`
+  - `cd build`
+  - `cmake .. -DCMAKE_BUILD_TYPE=Release`
+  - `make` (use `make -j2` if you have a dual-core machine)
+  - `sudo make install`
  
+You can now run the gtest-runner by typing `gtest-runner` into your console.
+
   
 
 
