@@ -94,6 +94,8 @@ You can now run the gtest-runner by typing `gtest-runner` into your console.
 
 ### Linux Build
 
+***
+
 Follow the instructions for the [Ubuntu Build](https://github.com/nholthaus/gtest-runner/wiki/Build-Instructions#ubuntu-build), with the following exceptions:
 
 Steps 3-5:
