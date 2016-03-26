@@ -31,6 +31,17 @@ Building the gtest-runner from source requires having the following programs ins
   > C:\Qt\5.6\msvc2015
 
   where msvc2015 is the name of your compiler. If you are building for x64, it should be in the form msvc2015_64.
-5. 
+  * If your `QTDIR` is not set, then set it using `set QTDIR=[path\to\Qt]`, where `[path\to\Qt] is replaced with your install path, example: `set QTDIR=C:\Qt\5.6\msvc2015`
+5. Ensure the cmake path is visible to the command line by typing `cmake --version`. If you see
+  > cmake version 3.4.3
+
+  or similar, proceed to step 6. Otherwise, determine the path to you cmake install, and add it to the path:
+
+  `set PATH="C:\Program Files (x86)\CMake\bin";%PATH%` (be sure to use the proper path for YOUR install) 
+6. Type the following commands into the prompt, and press enter after each one
+  * `md build`
+  * `  
+  
+
 
 
