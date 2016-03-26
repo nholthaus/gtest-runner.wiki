@@ -21,5 +21,16 @@ Building the gtest-runner from source requires having the following programs ins
 
 ***
 
-If you are already familiar with 
+1. Unzip the source files.
+  * example: extract the files to `C:\workspace\gtest-runner`
+2. Open a command line terminal by typing `cmd` into the cortana/start menu bar.
+3. use `cd` to navigate to the root directory of the source code.
+  * example: `cd C:\workspace\gtest-runner`
+4. Ensure that the `QTDIR` environment variable is properly set by typing `echo %QTDIR%`. You should see something like
+
+  > C:\Qt\5.6\msvc2015
+
+  where msvc2015 is the name of your compiler. If you are building for x64, it should be in the form msvc2015_64.
+5. 
+
 
