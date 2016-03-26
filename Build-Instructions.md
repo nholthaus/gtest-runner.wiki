@@ -1,5 +1,7 @@
 ### Prerequisites
 
+***
+
 Building the gtest-runner from source requires having the following programs installed
 
 * A working compiler
@@ -15,4 +17,9 @@ Building the gtest-runner from source requires having the following programs ins
   * _Recommended_: [CMake 3.5.1](https://cmake.org/download/)
   * _Minimum_: CMake 3.0
 
+### Windows Build
+
+***
+
+If you are already familiar with 
 
