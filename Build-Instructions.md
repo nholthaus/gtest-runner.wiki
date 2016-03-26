@@ -67,18 +67,18 @@ These steps have been tested on Ubuntu 14.04 LTS
   - `cd ~/gtest-runner`
   - `git tag -l`
   - `git checkout [version]`, where [version] was the newest version tag, example: `git checkout v1.0.0`
-3. Get gcc 4.9.3 (skip this setp if you already have it, or have a newer version)
+3. Get gcc 4.9.3 (skip this step if you already have it, or have a newer version)
   - `sudo add-apt-repository ppa:ubuntu-toolchain-r/test -y`
   - `sudo apt-get update -qq`
   - `sudo apt-get install g++-4.9 -y`
   - `export CXX="g++-4.9"`
-4. Get Qt 5.6 (skip this setp if you already have it, or have a newer version)
+4. Get Qt 5.6 (skip this step if you already have it, or have a newer version)
   - `sudo add-apt-repository ppa:beineri/opt-qt56-trusty -y`
   - `sudo apt-get update -qq`
   - `sudo apt-get install qt56base -y`
   - `sudo apt-get install qt56xmlpatterns -y`
   - `source /opt/qt56/bin/qt56-env.sh`
-5. Get CMake 3.4.3 (skip this setp if you already have it, or have a newer version)
+5. Get CMake 3.4.3 (skip this step if you already have it, or have a newer version)
   - `sudo add-apt-repository ppa:george-edison55/cmake-3.x -y`
   - `sudo apt-get update -qq`
   - `sudo apt-get install cmake -y`
