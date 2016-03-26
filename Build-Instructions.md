@@ -92,7 +92,19 @@ These steps have been tested on Ubuntu 14.04 LTS
  
 You can now run the gtest-runner by typing `gtest-runner` into your console.
 
-  
+### Linux Build
+
+Follow the instructions for the [Ubuntu Build](https://github.com/nholthaus/gtest-runner/wiki/Build-Instructions#ubuntu-build), with the following exceptions:
+
+Steps 3-5:
+  - use your systems package manager to get the prerequisites.
+  - if they are not available, download and build them from source. Make sure to set you `QTDIR`, and make sure your `LD_LIBRARY_PATH` environment variable includes `$QTDIR/lib`. Make sure your `PATH` variable include the the cmake `bin` directory.
+
+### OS X Build
+
+***
+
+No testing has been done with gtest-runner/OS X to date. If you're interested in using gtest-runner on a Mac, get in contact.  
 
 
 
