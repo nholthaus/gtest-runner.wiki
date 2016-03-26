@@ -43,8 +43,30 @@ Building the gtest-runner from source requires having the following programs ins
   `set PATH="C:\Program Files (x86)\CMake\bin";%PATH%` (be sure to use the proper path for YOUR install) 
 6. Type the following commands into the prompt, and press enter after each one
   * `md build`
-  * `  
-  
+  * `cd build`
+  * `cmake -Wno-dev ..`
+  * `cmake --build . --config Release`
+  * `cmake --build . --target PACKAGE --config Release`  
+  * `cd Release`
+  * Run the installer using `gtest-runner-v[VERSION]-[TARGET].exe`, where version is the gtest-version that you downloaded, and target is win32 or win64 depending on your platform. If you're not sure what to use, type the `dir` command to see which executable was generated.
+    * example: `gtest-runner-v1.0.0-win32.exe`
+
+The installer is used to create program shortcuts and links in your application menu. If you prefer not to use the installer (or can't use it), you can still run `gtest-runner.exe` directly from the Release directory.
+
+### Ubuntu (14.04 Trusty) Build
+
+1. Open a terminal window
+2. Un-tar the source code
+  - `cd ~/Downloads`
+  - `tar xvzf gtest-runner-1.0.0.tar.gz ~/gtest-runner-1.0.0`
+  - `cd ~/gtest-runner-1.0.0`
+3. Get gcc 4.9.3 (skip this setp if you already have it, or have a newer version)
+  - `sudo add-apt-repository ppa:ubuntu-toolchain-r/test -y`
+  - `sudo apt-get install g++-4.9 -y`
+4. Check your CXX setting
+  - `
+
+
 
 
 
