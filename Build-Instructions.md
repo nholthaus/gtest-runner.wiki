@@ -24,7 +24,7 @@ Building the gtest-runner from source requires having the following programs ins
 
 ***
 
-1. Unzip the source files.
+1. `Download the [Latest Source .zip](https://github.com/nholthaus/gtest-runner/releases), then unzip the source files.
   * example: extract the files to `C:\workspace\gtest-runner`
 2. Open a command line terminal by typing `cmd` into the cortana/start menu bar.
 3. use `cd` to navigate to the root directory of the source code.
@@ -56,15 +56,24 @@ The installer is used to create program shortcuts and links in your application 
 ### Ubuntu (14.04 Trusty) Build
 
 1. Open a terminal window
-2. Un-tar the source code
+2. `Download the [Latest Source .tar.gz](https://github.com/nholthaus/gtest-runner/releases), then un-tar the source code
   - `cd ~/Downloads`
   - `tar xvzf gtest-runner-1.0.0.tar.gz ~/gtest-runner-1.0.0`
   - `cd ~/gtest-runner-1.0.0`
 3. Get gcc 4.9.3 (skip this setp if you already have it, or have a newer version)
   - `sudo add-apt-repository ppa:ubuntu-toolchain-r/test -y`
+  - `sudo apt-get update -qq`
   - `sudo apt-get install g++-4.9 -y`
-4. Check your CXX setting
-  - `
+  - `export CXX="g++-4.9"`
+4. Get Qt 5.6 (skip this setp if you already have it, or have a newer version)
+  - `sudo add-apt-repository ppa:beineri/opt-qt56-trusty -y`
+  - `sudo apt-get update -qq`
+  - `sudo apt-get install qt56base -y`
+  - `sudo apt-get install qt56xmlpatterns -y`
+  - `source /opt/qt56/bin/qt56-env.sh`
+5. Get CMake 3.4.3 (skip this setp if you already have it, or have a newer version)
+ 
+  
 
 
 
