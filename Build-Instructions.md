@@ -55,11 +55,29 @@ These steps have been tested on Windows 10, but should be similar or the same fo
 
 The installer is used to create program shortcuts and links in your application menu. If you prefer not to use the installer (or can't use it), you can still run `gtest-runner.exe` directly from the Release directory.
 
-### Ubuntu Build
+### Ubuntu 15.10 Wily Build
 
 ***
 
-These steps have been tested on Ubuntu 14.04 LTS
+1. Open a terminal window
+2. Clone the repository and checkout the latest version of the code
+  - `git clone git@github.com:nholthaus/gtest-runner.git ~/gtest-runner`
+  - `cd ~/gtest-runner`
+  - `git tag -l` to see the available versions
+  - `git checkout [version]`, where [version] was the newest version tag, example: `git checkout v1.0.0`
+3. Build and install the code
+  - `cd ~/gtest-runner`
+  - `mkdir build`
+  - `cd build`
+  - `cmake .. -DCMAKE_BUILD_TYPE=Release`
+  - `make` (or use `make -j2` if you have a dual-core machine)
+  - `sudo make install`
+ 
+You can now run the gtest-runner by typing `gtest-runner` into your console.
+
+### Ubuntu 14.04 Trusty Build
+
+***
 
 1. Open a terminal window
 2. Clone the repository and checkout the latest version of the code
