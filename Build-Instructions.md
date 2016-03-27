@@ -48,6 +48,8 @@ These steps have been tested on Windows 10, but should be similar or the same fo
   * `cd build`
   * `cmake -Wno-dev ..`
   * `cmake --build . --config Release`
+  * you can now run `gtest-runner.exe` from the `build\Release` directory!
+7. (optional) If you have `NSIS` installed, you can create the installer package and install gtest-runner into your `Program Files`.
   * `cmake --build . --target PACKAGE --config Release`  
   * `cd Release`
   * Run the installer using `gtest-runner-v[VERSION]-[TARGET].exe`, where version is the gtest-version that you downloaded, and target is win32 or win64 depending on your platform. If you're not sure what to use, type the `dir` command to see which executable was generated.
