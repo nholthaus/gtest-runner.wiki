@@ -2,6 +2,7 @@
 * [Build Instructions](https://github.com/nholthaus/gtest-runner/wiki/Build-Instructions)
   * [Prerequisites](https://github.com/nholthaus/gtest-runner/wiki/Build-Instructions#prerequisites)
   * [Windows Build](https://github.com/nholthaus/gtest-runner/wiki/Build-Instructions#windows-build)
-  * [Ubuntu Build](https://github.com/nholthaus/gtest-runner/wiki/Build-Instructions#ubuntu-build)
+  * [Ubuntu 15.10 Build](https://github.com/nholthaus/gtest-runner/wiki/Build-Instructions#ubuntu-1510-wily-build)
+  * [Ubuntu 14.04 Build](https://github.com/nholthaus/gtest-runner/wiki/Build-Instructions#ubuntu-1404-trusty-build)
   * [Linux Build](https://github.com/nholthaus/gtest-runner/wiki/Build-Instructions#linux-build)
   * [OS X Build](https://github.com/nholthaus/gtest-runner/wiki/Build-Instructions#os-x-build)
