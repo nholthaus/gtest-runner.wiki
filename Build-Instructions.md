@@ -26,7 +26,7 @@ Building the gtest-runner from source requires having the following programs ins
 
 These steps have been tested on Windows 10, but should be similar or the same for Windows 7/8.
 
-_Make sure you've installed all the prerequisites before proceeding!_
+_Make sure you've installed all the [prerequisites](https://github.com/nholthaus/gtest-runner/wiki/Build-Instructions#prerequisites) before proceeding!_
 
 1. `Download the [Latest Source .zip](https://github.com/nholthaus/gtest-runner/releases), then unzip the source files.
   * example: extract the files to `C:\workspace\gtest-runner`
