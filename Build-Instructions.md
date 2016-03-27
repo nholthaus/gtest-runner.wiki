@@ -114,7 +114,7 @@ You can now run the gtest-runner by typing `gtest-runner` into your console.
 
 ***
 
-Follow the instructions for the [Ubuntu Build](https://github.com/nholthaus/gtest-runner/wiki/Build-Instructions#ubuntu-build), with the following exceptions:
+Follow the instructions for the [Ubuntu 14.04 Build](https://github.com/nholthaus/gtest-runner/wiki/Build-Instructions#ubuntu-1404-trusty-build), with the following exceptions:
 
 Steps 3-5:
   - use your systems package manager to get the prerequisites.
